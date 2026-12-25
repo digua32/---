@@ -1,10 +1,5 @@
 # 项目实战解析：基于深度学习搭建卷积神经网络模型算法，实现图像识别分类
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
-![CNN](https://img.shields.io/badge/Model-CNN-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-
 ## 1. 项目简介（Project Introduction）
 
 随着人工智能技术的快速发展，深度学习（Deep Learning）已经广泛应用于计算机视觉、自然语言处理及智能识别等领域。
