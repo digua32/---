@@ -523,7 +523,8 @@ python predict.py
 
 ### 11.1 手写数字识别
 
-![Prediction](results/prediction_result.png)
+<img width="590" height="517" alt="W5ylQQT5O_bHWdAkAX17Q6HpgnKSwXDCeP3x6N4YkXq2paSELjtn6VLYMIldDsI8AKaFVQ1GtX4WXuuP-lMjYOcZ-b0TlEtr4QenZ4szMMuUVb1Ip7oMK4lHsN_Cme4J7chA6UtPDR8pl8B-mH-uj2zMfzgXRdHBjXNJstR2qMq6Z3g7e7eBu4bJaDGrQR_U" src="https://github.com/user-attachments/assets/d1aa0287-c8fd-473b-8b84-d0e0dd720534" />
+
 
 ### 11.2 模型训练结果
 
