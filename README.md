@@ -528,11 +528,7 @@ python predict.py
 
 ### 11.2 模型训练结果
 
-![Training](results/training_result.png)
-
-### 11.3 混淆矩阵
-
-![Confusion Matrix](results/confusion_matrix.png)
+<img width="520" height="465" alt="82PfFhxx5QHoQJ4MO_XvK2TzuYOV8OFU-g3ytO3FYkDTZEzqsoyEpHPgs-zSYhEORIw-z-3yYWB6pHVS02htFZEUI9NuNP5lJsilk9QTcsAMIQxNTIJphZNM_5HR4H-J8xI-Dfl_58w---fZVFPGDbmuLdXOMqdeQk4WUQFsVPPS-0skcceRF686I3orNrZS" src="https://github.com/user-attachments/assets/96bbd5bc-d9aa-478b-9007-db07a6a82da7" />
 
 ## 12. 项目应用领域（Applications）
 
