@@ -521,24 +521,17 @@ python predict.py
 
 实验结果应根据实际执行程序后产生的数据填写。
 
-### 实验结果截图
+### 11.1 手写数字识别
 
-建议在此处加入以下图片：
+![Prediction](results/prediction_result.png)
 
-- 模型训练过程截图
-- 测试准确率截图
-- 手写数字预测结果截图
-- CNN 模型架构示意图
+### 11.2 模型训练结果
 
-例如：
+![Training](results/training_result.png)
 
-```text
-results/
-├── training_result.png
-├── accuracy_result.png
-├── prediction_result.png
-└── cnn_architecture.png
-```
+### 11.3 混淆矩阵
+
+![Confusion Matrix](results/confusion_matrix.png)
 
 ## 12. 项目应用领域（Applications）
 
